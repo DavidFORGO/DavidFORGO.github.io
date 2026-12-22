@@ -1,67 +1,82 @@
-<!DOCTYPE html>
+<!doctype html>
+<html lang="fr">
 <head>
-    
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>David.forgo_page</title>
-    <link rel="stylesheet" href="style.css"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>David FORGO, développeur logiciel</title>
+<meta name="description" content="Portfolio de David FORGO : projets, expérience et compétences.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f6fb;--card:#fff;--ink:#0b2a4a;--soft:#4a6079;--accent:#08707f;--hero:#0b2a4a;--line:#cfdbea}
+@media (prefers-color-scheme:dark){:root{--bg:#07182b;--card:#0f2640;--ink:#e8f0fa;--soft:#a7bbd3;--accent:#4fcbdb;--hero:#040f1d;--line:#23425f;color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:18px/1.6 "Source Sans 3",sans-serif}
+.w{max-width:960px;margin:auto;padding:0 22px}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.1}
+a{color:var(--accent);font-weight:600}
+header{background:var(--hero);color:#fff;padding:20px 0 64px}
+nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+nav a,header a{color:#9fe4ee}
+h1{font-size:clamp(3.2rem,13vw,7rem);font-weight:800;margin:56px 0 18px}
+header p{max-width:58ch}
+.btn{display:inline-block;margin:22px 10px 0 0;padding:11px 20px;border:2px solid #9fe4ee;border-radius:6px;text-decoration:none}
+.btn.main{background:#9fe4ee;color:#0b2a4a}
+h2{font-size:2rem;margin:64px 0 20px}
+.soft{color:var(--soft)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px}
+.wide{grid-column:1/-1;border-top:5px solid var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:12px}
+.tags li{border:1px solid var(--line);border-radius:5px;padding:2px 10px;font-size:.92rem}
+.time{border-left:3px solid var(--accent);padding-left:22px}
+.time>div{margin-bottom:28px}
+ul.list{padding-left:20px}
+footer{background:var(--hero);color:#fff;margin-top:72px;padding:40px 0}
+footer a{color:#9fe4ee}
+</style>
 </head>
-<body id="main_top">
-<nav>
-    <div class="pres">
-        <h3>David <br>FORGO </h3>
-        <p>Etudiant en Génie Logiciel,<br>
-        Réseaux Informatique et<br>
-        Télécommunication<br>
-        Ouagadougou-BURKINA FASO</p>
-    </div>
-    <div class="onglets">
-        <a href="#main_top">Portfolio</a>
-        <a href="">Services</a>
-        <a href="cvsecond.html">Profil</a>
-        <a href="#prof">Competences</a>
-        <a href="">Blockchain</a>
-        <a href="">Livres</a>
-        <a href="">Blog</a>
-        <a href="#contact">contacts</a>
-    </div>
-</nav>
+<body>
+<header><div class="w">
+<nav><a href="#profil">Profil</a><a href="#projets">Projets</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></nav>
+<h1>David<br>FORGO</h1>
+<p>Développeur logiciel, web et mobile. Chef de projet et webmestre à la Fondation Revie, à Ouagadougou.</p>
+<a class="btn main" href="#projets">Voir les projets</a><a class="btn" href="https://github.com/DavidFORGO">GitHub</a>
+</div></header>
+<main class="w">
+<h2 id="profil">Profil</h2>
+<p>Titulaire d’une licence en génie logiciel, formé au développement logiciel, aux bases de données, aux réseaux et aux systèmes. Mon parcours est complété par des apprentissages en intelligence artificielle, en traitement de données avec Python, en IoT et en infonuagique.</p>
+<p><strong>Intérêt de recherche :</strong> l’IA appliquée au génie logiciel, en particulier aux tests logiciels.</p>
 
-<header>
-    <h2>A mon sujet</h2>
-</header>
-<section id="container">
-    <div id="ecol">
-        <img src="champion.jpg" alt="Image FORGO" class="" align=center/>
-        <p>Etudiant <br>1ère année en Génie Logiciel à l'Université Virtuelle du Burkina et <br> 
-            Niveau 2ème année en Réseaux et Télécom à School of Management.</p>
-    </div>
-    
-    <div id="prof">
-        <p>Dôter des connaissances en réseau informatiquue,<br>
-         j'ai egalement des bonnes notions en programmation informatique<br>ainsi que
-          dans la conception et le design de site web.</p>
-        <p>J'aimerais me specialiser plus tard dans le Big Data.</p>
-    </div>
-</section>
+<h2 id="projets">Projets</h2>
+<p class="soft">Code source privé.</p>
+<div class="grid">
+<article class="box wide"><h3>Plateforme souscripteur</h3><p class="soft">Projet de fin d’études, plus de 500 utilisateurs</p><p>Suivi des souscriptions d’actionnaires : reçus, calcul des bénéfices, retraits, exports PDF et paiement uPay traité côté serveur.</p><ul class="tags"><li>PHP</li><li>MySQL</li><li>uPay</li></ul></article>
+<article class="box"><h3>APJP</h3><p class="soft">Plus de 500 utilisateurs</p><p>Gestion des membres et des cotisations mensuelles, paiement côté serveur, journal d’activité et export CSV.</p><ul class="tags"><li>PHP</li><li>MySQL</li><li>uPay</li></ul></article>
+<article class="box"><h3>gest_pro</h3><p class="soft">Fondation Revie, plus de 100 utilisateurs</p><p>Application de gestion avec des modules de rapports et de bons.</p><ul class="tags"><li>Laravel</li></ul></article>
+<article class="box"><h3>Sites WordPress</h3><p class="soft">Conception</p><p><a href="https://unithon.org">unithon.org</a><br><a href="https://manourriture-masante.bf">manourriture-masante.bf</a></p><ul class="tags"><li>WordPress</li></ul></article>
+</div>
 
-<footer>
-    <diV class="me_contacter">
-        <diV class="retrou">
-            <h1>Retrouver moi</h1>
-        </diV>
-    </diV>
-    <diV class="reseau_so">
-        <a href="https://web.facebook.com/"><img src="facebookicon1.png" alt="facebook" width="45px" height="45px" /></a>
-        <a href=""><img src="telegramicon.png" alt="telegram icon" width="45px" height="45px" /></a>
-        <a href="https://accounts.google.com/signin/v2/identifier?flowName=GlifWebSignIn&flowEntry=AddSession"><img src="gmail.png" alt="gmail icon" width="45px" height="45px" /></a>
-        <a href="https://github.com/DavidFORGO?tab=repositories"><img src="github.png" alt="github icon" width="45px" height="45px" /></a>
-    </diV>
-    <div id="contact">
-        <p id="contact"><h4>Contact: 65480439/ 58730322  email: davidforgo48@gmail.com|&copy; 2021, My website</h4></p>
-     </div>
-    
-   
-    </footer>
+<h2 id="parcours">Parcours</h2>
+<div class="time">
+<div><h3>Chef de projet et webmestre</h3><p class="soft">Fondation Revie, depuis février 2024</p><ul class="list"><li>Plateforme de gestion des souscriptions et des souscripteurs</li><li>Plateforme de gestion des cotisations mensuelles</li><li>Gestion des sites et des plateformes web</li></ul></div>
+<div><h3>Licence en génie logiciel</h3><p class="soft">Université Virtuelle du Burkina Faso, 2025</p></div>
+<div><h3>BAC + 2 en réseaux informatiques et télécommunications</h3><p class="soft">School of Management, 2022</p></div>
+</div>
+
+<h2 id="competences">Compétences</h2>
+<div class="grid">
+<div class="box"><h3>Langages</h3><p>PHP, JavaScript, TypeScript, Dart, Java, C</p></div>
+<div class="box"><h3>Web et mobile</h3><p>Laravel, Angular, React, React Native, Flutter</p></div>
+<div class="box"><h3>Données et IA</h3><p>Python (NumPy, Pandas), MySQL</p></div>
+<div class="box"><h3>Outils</h3><p>Git, GitLab, WordPress, Adobe (notions d’UI/UX)</p></div>
+</div>
+
+<h2>Formations et certifications</h2>
+<ul class="list"><li>2025 : introduction à l’IoT et à l’infonuagique</li><li>2023 : Internet Security Forum</li><li>2021 : Seeds for the Future, Huawei Burkina</li><li>IA : collecte et manipulation de données avec NumPy et Pandas</li><li>Certifications PHP (Sololearn) et Dart (Nextflutter)</li></ul>
+<h2>Langues</h2>
+<p>Français, anglais</p>
+</main>
+<footer id="contact"><div class="w"><h3>Me contacter</h3><p><a href="mailto:forgo.dav@gmail.com">forgo.dav@gmail.com</a><br><a href="https://github.com/DavidFORGO">github.com/DavidFORGO</a><br><a href="https://unisoft.bf">unisoft.bf</a><br>Ouagadougou, Burkina Faso</p></div></footer>
 </body>
 </html>
